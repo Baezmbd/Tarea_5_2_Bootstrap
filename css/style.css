@@ -1,0 +1,128 @@
+/* Estilos generales */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef3f8;
+    color: #1f2937;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25); }
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+/* Hero */
+.hero {
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 520px;
+    margin-top: 56px;
+}
+
+.hero-overlay {
+    min-height: 520px;
+    background: linear-gradient(
+        rgba(0, 20, 50, 0.78),
+        rgba(0, 20, 50, 0.60)
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Contenido interno */
+.page-content {
+    margin-top: 110px;
+    margin-bottom: 60px;
+}
+
+/* Tarjetas de servicios y proyectos */
+.service-card,
+.project-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; }
+
+.service-card:hover,
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25); }
+
+.service-card img,
+.project-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+/* Caja informativa */
+.info-box {
+    background-color: white;
+    padding: 30px;
+    border-left: 6px solid #0d6efd;
+    border-radius: 14px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.15); }
+
+/* Formulario */
+.contact-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.15); }
+
+/* Botones */
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #084298;
+}
+
+.btn-warning {
+    font-weight: bold;
+    border-radius: 25px;
+    padding: 10px 25px;
+}
+
+/* Footer */
+.footer {
+    background-color: #0d3b66;
+    margin-top: 40px;
+}
+
+/* Diseño responsivo */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 420px;
+    }
+
+    .hero-overlay {
+        min-height: 420px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .page-content {
+        margin-top: 90px;
+    }
+
+    .info-box,
+    .contact-card {
+        padding: 22px;
+    }
+}
